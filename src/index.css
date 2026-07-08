@@ -1,0 +1,48 @@
+/* Core CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base Document Configuration */
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #10141e; /* Matches your dashboard background */
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* React Application Container Layer */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Clean up focus outlines across buttons and inputs for a modern look */
+button, input {
+  font-family: inherit;
+}
+
+/* Custom scrollbar adjustments for the entire web page track */
+body::-webkit-scrollbar {
+  width: 8px;
+}
+
+body::-webkit-scrollbar-track {
+  background: #10141e;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: #161d2f;
+  border-radius: 4px;
+}
+
+body::-webkit-scrollbar-thumb:hover {
+  background: #2b354f;
+}
