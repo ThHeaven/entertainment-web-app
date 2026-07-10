@@ -1,6 +1,6 @@
 # 🎬 Entertainment Web Application
 
-A modern, highly optimized entertainment web application powered by React and the TMDB API. The project features an enterprise-grade configuration layer[cite: 3], modular styling via SCSS Modules[cite: 4, 5], infinite scrolling pagination driven by the browser Intersection Observer API, and client-side data persistence.
+A modern, highly optimized entertainment web application powered by React and the TMDB API. The project features an enterprise-grade configuration layer, modular styling via SCSS Modules, infinite scrolling pagination driven by the browser Intersection Observer API, and client-side data persistence.
 
 ---
 
