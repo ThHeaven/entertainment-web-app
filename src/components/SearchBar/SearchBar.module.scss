@@ -1,0 +1,41 @@
+@use '../../variables' as v;
+
+.searchBar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  margin-top: 8px;
+
+  span {
+    font-size: 24px;
+    color: v.$text-light;
+    user-select: none;
+  }
+
+  input {
+    width: 100%;
+    background: none;
+    border: none;
+    border-bottom: 1px solid transparent;
+    color: v.$text-light;
+    font-size: 1.2rem;
+    font-weight: 300;
+    outline: none;
+    padding-bottom: 8px;
+    transition: border-color 0.2s ease;
+
+    @media (min-width: 768px) {
+      font-size: 1.5rem;
+    }
+
+    &::placeholder {
+      color: v.$text-inactive;
+      opacity: 0.6;
+    }
+
+    &:focus {
+      border-bottom-color: v.$text-inactive;
+    }
+  }
+}

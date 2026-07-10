@@ -1,0 +1,98 @@
+@use '../../variables' as v;
+
+.trendingSection {
+  margin-bottom: 24px;
+}
+
+.carouselTitle {
+  font-size: 1.5rem;
+  font-weight: 300;
+  margin-bottom: 16px;
+  color: v.$text-light;
+}
+
+.trendingScroll {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 16px;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.trendingCard {
+  position: relative;
+  min-width: 300px;
+  width: 300px;
+  height: 170px;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+
+  @media (min-width: 768px) {
+    min-width: 470px;
+    width: 470px;
+    height: 230px;
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+}
+
+.infoOverlay {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.bookmarkBtn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: rgba(16, 20, 30, 0.5);
+  border: none;
+  color: v.$text-light;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: v.$text-light;
+    color: v.$bg-dark;
+  }
+}
+
+.metaRow {
+  display: flex;
+  gap: 8px;
+  font-size: 0.75rem;
+  color: #cbd5e1;
+  margin-bottom: 4px;
+}
+
+.mediaTitle {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: v.$text-light;
+  margin: 0;
+
+  @media (min-width: 768px) {
+    font-size: 1.5rem;
+  }
+}

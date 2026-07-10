@@ -1,0 +1,68 @@
+@use '../../variables' as v;
+
+.sidebar {
+  width: 100%;
+  height: 56px;
+  background-color: v.$surface-dark;
+  border-radius: 8px;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 16px;
+  z-index: 100;
+
+  @media (min-width: 768px) {
+    width: 96px;
+    height: calc(100vh - 64px);
+    border-radius: 20px;
+    padding: 32px 0;
+    flex-direction: column;
+    top: 32px;
+  }
+}
+
+.navLinks {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: center;
+
+  @media (min-width: 768px) {
+    flex-direction: column;
+    gap: 40px;
+    margin-top: -150px;
+  }
+
+  button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #5a698f;
+    transition: color 0.2s ease;
+
+    &:hover, &.active {
+      color: v.$text-light;
+    }
+  }
+}
+
+.logo {
+  color: v.$accent-red;
+  font-size: 24px;
+}
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid white;
+
+  @media (min-width: 768px) {
+    width: 40px;
+    height: 40px;
+  }
+}

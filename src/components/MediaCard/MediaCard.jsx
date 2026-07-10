@@ -1,6 +1,10 @@
-import React from 'react';
+import React, { useContext } from 'react';
+import { AppContext } from '../../AppContext';
+import styles from './MediaCard.module.scss';
 
-export default function MediaCard({ item, bookmarks, toggleBookmark, styles }) {
+export default function MediaCard({ item }) {
+    const { bookmarks, toggleBookmark } = useContext(AppContext);
+
     return (
         <div className={styles.regularCard}>
             <div className={styles.imageWrapper}>
