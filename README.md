@@ -1,16 +1,59 @@
-# React + Vite
+# 🎬 Entertainment Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, highly optimized entertainment web application powered by React and the TMDB API. The project features an enterprise-grade configuration layer[cite: 3], modular styling via SCSS Modules[cite: 4, 5], infinite scrolling pagination driven by the browser Intersection Observer API, and client-side data persistence.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Complete Local Setup & Execution Guide
 
-## React Compiler
+Follow these exact steps in your terminal to configure, install, and run the application locally:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 1. Environment Setup (Node.js)
+This project includes an `.nvmrc` file to ensure the correct Node.js version is used. Switch to the target project version by running:
+```bash
+nvm use
 
-## Expanding the Oxlint configuration
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+*(If you do not use NVM, please ensure you are running Node.js version 20 or higher).*
+
+### 2. Install Project Dependencies
+
+Pull down all required runtime packages and configuration tools specified in the package manifest:
+
+```bash
+npm install
+
+```
+
+### 3. Environment Variables Injection
+
+The application securely validates API keys through a centralized configuration module. You must create a local `.env` file from the provided example template:
+
+1. Duplicate the template file:
+```bash
+cp .env.example .env
+
+```
+
+
+2. Open the newly created `.env` file and replace the placeholder text with your personal TMDB Read Access Token:
+```text
+VITE_TMDB_ACCESS_TOKEN=your_actual_tmdb_jwt_token_here
+
+```
+
+
+
+### 4. Run the Local Development Server
+
+Launch the local Vite development compilation instance:
+
+```bash
+npm run dev
+
+```
+
+Once the compilation finishes, open your browser and navigate to the local address displayed in your terminal (typically **`http://localhost:5173`**).
+
+---
